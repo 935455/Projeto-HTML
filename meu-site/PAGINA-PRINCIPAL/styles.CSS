@@ -1,0 +1,52 @@
+.Principal{
+    font-size: 210%;
+    font-family: cover;
+    position: absolute;
+    top: 20%;
+    left: 21%;
+    color:#ffffff;
+}
+body{
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url(img/5.jpg);
+}
+.Lista{
+    position: absolute;
+    top: 30%;
+    left: 20%;
+    color: aliceblue;
+}
+ul{
+    float: left;
+    display: flex;
+    padding-top: 10px;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+    margin-left: 60px;
+    font-size: 16px;
+}
+ul li a{
+    text-decoration: none;
+    color: azure;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+    transition: .3s ease;
+}
+ul li a:hover{
+    color: #00ff4c;
+}
+.Respo h2{
+    color:rgb(236, 237, 255);
+    font-size: 16px;
+}
+.CT h3{
+    font-size: 16px;
+    color: #c9d3cc;
+    position: absolute;
+    top: 0%;
+    left: 80%;
+}
+.SB{
+    display: none;
+}
